@@ -1,0 +1,22 @@
+server:
+  port: 10002
+
+base:
+  domain: "https://urs.ly/"
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/s7
+    username: s7
+    password: s7
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      timeout: 2000ms
+
+jpa:
+  hibernate:
+    ddl-auto: true
+  show-sql: rue
+
